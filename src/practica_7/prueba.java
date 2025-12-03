@@ -9,6 +9,7 @@ public class prueba {
 		
 		suma= num1 + num2; 
 
+		System.out.println(suma);
 	}
 
 }
