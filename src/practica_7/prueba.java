@@ -7,7 +7,9 @@ public class prueba {
 		int num2= 2;
 		int suma= 0;
 		
-		suma= num1 + num2;
+		suma= num1 + num2; 
+		
+		System.out.println(suma);
 
 	}
 
